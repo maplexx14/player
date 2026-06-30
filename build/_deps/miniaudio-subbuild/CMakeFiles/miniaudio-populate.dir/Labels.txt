@@ -1,0 +1,14 @@
+# Target labels
+ miniaudio-populate
+# Source files and their labels
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/CMakeFiles/miniaudio-populate
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/CMakeFiles/miniaudio-populate.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/CMakeFiles/miniaudio-populate-complete.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-build.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-configure.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-download.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-install.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-mkdir.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-patch.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-test.rule
+/Users/maplex/milstartup/build/_deps/miniaudio-subbuild/miniaudio-populate-prefix/src/miniaudio-populate-stamp/miniaudio-populate-update.rule
